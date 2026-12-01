@@ -7,7 +7,7 @@ Se prueban estos servicios:
 - **SauceDemo**, para las pruebas de interfaz.
 - **JSONPlaceholder**, para las pruebas de API.
 
-Repositorio: [proyecto-final-automation-testing-Camila-Quispe](https://github.com/camilamblp/proyecto-final-automation-testing-Camila-Quispe)
+Repositorio: [proyecto-final-automation-testing-Camila-Quispe](https://github.com/quispecamilaclaudia/proyecto-final-automation-testing-Camila-Quispe)
 
 ## Tecnologías utilizadas
 
